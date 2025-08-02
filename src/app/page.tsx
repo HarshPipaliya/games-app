@@ -95,7 +95,7 @@ const Home = () => {
                                         <span className="text-2xl font-bold text-primary">{category.gamesCount}</span>
                                         <span className="text-muted-foreground ml-2">games available</span>
                                     </div>
-                                    <Link href={`/category/${category.id}`}>
+                                    <Link href={`/games/${category.id}`}>
                                         <Button size="lg" className="w-full">
                                             Start Playing
                                         </Button>

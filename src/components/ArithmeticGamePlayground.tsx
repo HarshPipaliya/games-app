@@ -17,7 +17,7 @@ interface GamePlaygroundProps {
   operation: string;
 }
 
-const GamePlayground = ({ gameType }: GamePlaygroundProps) => {
+const ArithmeticGamePlayground = ({ gameType }: GamePlaygroundProps) => {
   const [timeLeft, setTimeLeft] = useState(60);
   const [currentExpression, setCurrentExpression] = useState("");
   const [correctAnswer, setCorrectAnswer] = useState(0);
@@ -256,4 +256,4 @@ const GamePlayground = ({ gameType }: GamePlaygroundProps) => {
   );
 };
 
-export default GamePlayground;
+export default ArithmeticGamePlayground;

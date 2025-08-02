@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft, Play, RotateCcw } from 'lucide-react';
-import GamePlayground from '@/components/GamePlayground';
+import ArithmeticGamePlayground from '@/components/ArithmeticGamePlayground';
 
 const AdditionGame = () => {
     const router = useRouter()
@@ -40,7 +40,7 @@ const AdditionGame = () => {
             <div className="min-h-screen bg-background p-6">
                 <div className="max-w-4xl mx-auto">
                     <button
-                        onClick={() => router.push('/category/math')}
+                        onClick={() => router.push('/games/math')}
                         className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground mb-6"
                     >
                         <ArrowLeft className="w-4 h-4" />
@@ -94,7 +94,7 @@ const AdditionGame = () => {
                     <div className="w-32" />
                 </div>
 
-                <GamePlayground gameType="addition" operation={game.operation} />
+                <ArithmeticGamePlayground gameType="addition" operation={game.operation} />
             </div>
         </div>
     )
